@@ -1,0 +1,12 @@
+flowchart LR
+    subgraph P["pure function: output depends only on input"]
+        direction LR
+        I1("input") --> F1["f"] --> O1("output")
+    end
+    subgraph IM["impure function: reaches outside itself"]
+        direction LR
+        I2("input") --> F2["g"] --> O2("output")
+        S(("shared<br/>state")) -.->|reads| F2
+        F2 -.->|writes| S
+        F2 -.->|side effect| E(("world"))
+    end
