@@ -1,0 +1,6 @@
+flowchart LR
+    GOAL("goal") --> LLM{"llm: reason + plan"}
+    LLM -->|action| TOOL("tool call")
+    TOOL --> ENV("environment")
+    ENV -->|observation| LLM
+    LLM -->|goal met| OUT("answer")
