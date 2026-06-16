@@ -17,6 +17,8 @@ domain: meta
 ## philosophy and thought
 
 - [[science]]
+- [[probability]]
+- [[calculus]]
 - [[buddhism]]
 - [[christianity]]
 - [[descartes]]
@@ -47,5 +49,6 @@ domain: meta
 - [[neoliberalism]]
 - [[1984]]
 - [[greece]]
+- [[edo-period]]
 
 Tags: `#meta/index` `#knowledge/vault`
