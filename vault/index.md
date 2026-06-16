@@ -35,6 +35,8 @@ domain: meta
 - [[clean-architecture]]
 - [[clean-code]]
 - [[caching]]
+- [[large-language-model]]
+- [[agent-llm]]
 - [[spark]]
 - [[medallion-architecture]]
 

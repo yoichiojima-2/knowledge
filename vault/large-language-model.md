@@ -41,6 +41,7 @@ the striking empirical fact is the **scaling law**: predictably, as you grow the
 
 ## related
 
+- [[agent-llm]] — the model placed inside a loop and given tools, turning a one-shot predictor into something that chooses and takes a sequence of actions
 - [[turing-machine]] — the formal ceiling on what any machine can compute; the llm is a particular, statistical inhabitant of that space, bounded by a finite context where the turing machine assumed an infinite tape
 - [[caching]] — the model as a lossy compressed copy of its training data, sharing the cache's staleness and invalidation failure modes
 - [[cognitive-function]] — perception as the brain's best guess filling underdetermined input; the llm's next-token guess is the same move, and hallucination is its version of a confident false memory
